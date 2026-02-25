@@ -1,0 +1,27 @@
+
+doctor_map = {
+    "Fungal Infection": "Dermatologist",
+    "Malaria": "General Physician",
+    "Varicose veins": "Vascular Surgeon",
+    "Allergy": "Allergist",
+    "Chickenpox": "General Physician",
+    "Hypothyroidism": "Endocrinologist",
+    "GERD": "Gastroenterologist",
+    "Dengue": "General Physician",
+    "Vertigo": "Neurologist",
+    "Chronic cholestasis": "Hepatologist",
+    "Peptic ulcer disease": "Gastroenterologist",
+    "Acne": "Dermatologist",
+    "Drug reaction": "General Physician",
+    "Hepatitis A": "Hepatologist",
+    "Urinary tract infection": "Urologist",
+    "Piles": "Proctologist",
+    "Hepatitis B": "Hepatologist",
+    "Psoriasis": "Dermatologist",
+    "AIDS": "Infectious Disease Specialist",
+    "Hepatitis C": "Hepatologist",
+    "Diabetes": "Endocrinologist",
+    "Hypertension": "Cardiologist",
+    "Tuberculosis": "Pulmonologist",
+    "Pneumonia": "Pulmonologist"
+}

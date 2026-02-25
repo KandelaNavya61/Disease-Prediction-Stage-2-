@@ -1,0 +1,2 @@
+Random Forest Accuracy: 72.75%
+Decision Tree Accuracy: 70.50%
